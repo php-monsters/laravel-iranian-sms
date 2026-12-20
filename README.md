@@ -51,6 +51,7 @@ php artisan vendor:publish --provider="Tartan\IranianSms\SmsServiceProvider" --t
 * smsir اسمس آی آر
 * ghasedak قاصدک
 * parsasms پارسا اسمس
+* farazsms فراز اس ام اس
 
 
 
@@ -92,6 +93,13 @@ return [
         'gateway' => env('IRANIANSMS_PARSASMS_GATEWAY','http://api.parsasms.com/v2/sms/send/simple'),
         'api_key' => env('IRANIANSMS_PARSASMS_APIKEY'),
         'sender' => env('IRANIANSMS_PARSASMS_SENDER')
+    ],
+
+    'farazsms' => [
+        'gateway' => env('IRANIANSMS_FARAZSMS_GATEWAY', 'https://api.iranpayamak.com'),
+        'api_key' => env('IRANIANSMS_FARAZSMS_APIKEY'),
+        'sender' => env('IRANIANSMS_FARAZSMS_SENDER'),
+        'number_format' => env('IRANIANSMS_FARAZSMS_NUMBER_FORMAT', 'english'),
     ],
 
     'slack' => [
