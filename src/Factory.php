@@ -3,6 +3,7 @@
 namespace Tartan\IranianSms;
 
 use Tartan\IranianSms\Adapter\Discord;
+use Tartan\IranianSms\Adapter\FarazSms;
 use Tartan\IranianSms\Adapter\Ghasedak;
 use Tartan\IranianSms\Adapter\MehrAfzar;
 use Tartan\IranianSms\Adapter\KaveNegar;
@@ -44,6 +45,9 @@ class Factory
                 break;
             case 'parsasms':
                 return new ParsaSms($account);
+                break;
+            case 'farazsms':
+                return new FarazSms($account);
                 break;
             default:
                 throw new Exception('Adapter not defined');

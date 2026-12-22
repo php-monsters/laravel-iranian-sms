@@ -40,5 +40,12 @@ return [
         'gateway' => env('IRANIANSMS_PARSASMS_GATEWAY','http://api.parsasms.com/v2/sms/send/simple'),
         'api_key' => env('IRANIANSMS_PARSASMS_APIKEY','test'),
         'sender' => env('IRANIANSMS_PARSASMS_SENDER','test')
-    ]
+    ],
+
+    'farazsms' => [
+        'gateway'       => env('IRANIANSMS_FARAZSMS_GATEWAY', 'https://api.iranpayamak.com'),
+        'api_key'       => env('IRANIANSMS_FARAZSMS_APIKEY', 'test'),
+        'sender'        => env('IRANIANSMS_FARAZSMS_SENDER', 'test'),
+        'number_format' => env('IRANIANSMS_FARAZSMS_NUMBER_FORMAT', 'english'),
+    ],
 ];
